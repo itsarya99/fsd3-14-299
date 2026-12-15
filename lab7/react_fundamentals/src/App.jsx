@@ -5,13 +5,10 @@
 // the tag must be closed
 // component first character must be capital letter
 
-import Booklist from "./components/BookList.jsx";
-export default function App() {
+import MyButton from "./components/MyButton.jsx";
+import Products from "./components/Products.jsx";
 
-  return (
-  <>
-    <h1>Hello React</h1>
-    <Booklist />
-    </>
-    );
+export default function App() {
+  return <Products />;
+
 }
